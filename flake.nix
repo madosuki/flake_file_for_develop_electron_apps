@@ -11,10 +11,10 @@
       system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        nodejsVersion = "v24.11.1";
+        nodejsVersion = "v24.22.1";
         nodejsSrc = pkgs.fetchurl {
-            url = "https://nodejs.org/dist/${nodejsVersion}/node-${nodejsVersion}-linux-x64.tar.xz";
-            sha256 = "1a49h9dvl7gi136x7606vrvdg319ak18fd30r9552688a2lb1qv0";
+          url = "https://nodejs.org/dist/${nodejsVersion}/node-${nodejsVersion}-linux-x64.tar.xz";
+          sha256 = "1rlmf2kjmkpwhi5s11l0flr5xvpjd94bv9xm3y07p3vinsd2l5vc";
         };
         customNodejs = pkgs.stdenv.mkDerivation {
             inherit nodejsVersion;
