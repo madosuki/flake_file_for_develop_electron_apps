@@ -83,7 +83,7 @@
 
           # vue
           vtsls
-          vue-language-server
+          # vue-language-server
 
           # js runtime
           customNodejs
